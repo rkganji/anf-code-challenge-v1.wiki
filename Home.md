@@ -11,10 +11,23 @@ After installing the code and content packages, page `/content/anf-code-challeng
 
 ## Exercise 2
 
-PR: 
+PR: https://github.com/rkganji/anf-code-challenge-v1/pull/2
 
 After installing the code and content packages, page `/content/anf-code-challenge/us/en/news-feed.html` can be used for testing the news feed component.
 
 - `NewsFeedModel.java` is the sling model backing the news feed component
 - News feed component is available under `/apps/anf-code-challenge/components/newsfeed`
 - Test coverage report for the `NewsFeedModel.java` is committed under `src/test/resources` folder of core project
+
+## Exercise 3
+
+PR: https://github.com/rkganji/anf-code-challenge-v1/pull/3
+
+- Queries are documented in `src/java/resources/Exercise3.html`
+- Implementations for executing queries via QueryBuilder API and SQL2 queries are demonstrated in `ContentServiceImpl.java`
+
+## Exercise 4
+
+PR: https://github.com/rkganji/anf-code-challenge-v1/pull/4
+
+- Please refer `PageCreateListener`
